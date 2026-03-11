@@ -1,0 +1,121 @@
+body{ margin: 0; text-align: center;font-family: "Caveat", cursive;}
+nav{width: 100%; height: 150px; background-color: rgb(117, 100, 87);
+ display: flex; justify-content: space-evenly; align-items: center; 
+ flex-direction: row;}
+ .img{ height: 120px;width: 175; margin-bottom: 10px; margin-left: 70px; padding: -5;}
+ .pic{width: 100%;}
+ ul{list-style: none; display: flex; width: 600px; justify-content: start;
+ justify-content: space-around; font-size: 1.3rem; margin-right: 70px;
+gap: 20px;}
+ li{color: white; font-size: larger; }
+ a{text-decoration: none;}
+.section1{background-image: url(images/hero.jpg); width: 100%; 
+     height: 85%; background-size: cover; overflow: auto;
+}
+.s1{margin-top: 220px;}
+#one{ color: white; font-size: 3.3rem; font-weight: bolder}
+#two{color: rgb(191, 180, 40); font-size: 2.2rem;font-weight: bolder
+  }
+span{animation: color; animation-duration: 4s; animation-iteration-count: infinite;}
+@keyframes color{ from{color: rgba(191, 180, 40,0);} to{color: rgb(191,180,40,);}}
+.section2{ background-color: rgb(228, 222, 216); width: 100%;
+height: 130%; display: flex; flex-wrap: wrap;
+justify-content: center;
+}
+.p1 { color: rgb(191, 180, 40); width: 100%; font-weight: bolder;
+text-align: center; font-size: 4rem; margin: 80px; 
+}
+.about{ width: 500px; height: 350px; 
+background-image: url(images/about.jpg); background-size: cover;
+margin-left: 100px; margin-top: -150px;
+}
+.aboutp{ width:650px; height: 500px; font-size: 2.2rem; 
+text-align: start; margin-top: -180px;}
+.aboutp h3{ padding-bottom: -15px; margin-top: 5px;font-weight: bolder}
+.s2{display: flex; gap: 25px;}
+.section3{ width: 100%;height: 120%;background-color: rgb(64, 53, 49);
+padding-top: 15px;}
+.p2 { color: rgb(191, 180, 40); width: 100%; font-weight: bolder;
+text-align: center; font-size: 4rem;
+}
+.drinks{justify-content: center; align-items: center;font-size: 3rem;
+display: flex; gap: 5px; color: white;font-weight: bold;
+}
+.drink{ width: 25%; height: 40%; }
+.drink:hover .im{ transform: scale(1.07, 1.07);}
+.im{width: 85%; border-radius: 20%; transition-duration: 0.2s; }
+.section4{width: 100%; height: 150%; padding-top: 5%;
+background-color: rgb(64, 53, 49); }
+.p3 { color: rgb(191, 180, 40); width: 100%; font-weight: bolder;
+text-align: center; font-size: 4rem;
+}
+.s4{display: flex; width: 100%; height: 70%; gap: 10px 15px; flex-wrap: wrap;
+justify-content: center; align-items: center;}
+.ser{width: 100%; height: 100%; text-align: start; font-size: 2rem;
+}
+.se4{width: 38%; height: 48%; }
+#ser1{border-top-left-radius: 20%; 
+background: linear-gradient(to right,white,rgb(191, 180, 40) 90%);}
+#ser2{border-top-right-radius: 20%;
+background: linear-gradient(to left,white,rgb(191, 180, 40)90%);}
+#ser3{border-bottom-left-radius: 20%;
+background: linear-gradient(to right,white,rgb(191, 180, 40)90%);}
+#ser4{border-bottom-right-radius: 20%;
+background: linear-gradient(to left,white,rgb(191, 180, 40)90%);}
+.bold{ font-size: 2.4rem; font-weight: bolder; height: 2.5%; margin-left: 7%;}
+.baby{margin-left: 7%;}
+.section5{width: 100%; height: 120%;
+background-color: rgb(228, 222, 216); margin-top: -70px;
+}
+.p4 { color: rgb(191, 180, 40); width: 100%; font-weight: bolder;
+text-align: center; font-size: 4rem; padding-top: 8%;
+}
+.contacts{ display: flex; width: 100%; height: 90%;justify-content:center;
+margin-top: -2%; gap: 3%;}
+.form{width: 42%; height: 60% ; }
+form{display: flex; flex-wrap: wrap; height: 80%; width: 100%;
+text-align: start; gap: 0;}
+input{width: 100%; height: 100%; border-radius: 1rem; 
+font-family: "Caveat", cursive; }
+.in{width: 100%; height: 17%; border-radius: 20%;}
+#bot{width: 25%; height: 12%; margin-left: 35%; transition-duration: 0.1s;}
+#bot:hover{transform: scale(1.07,1.07);}
+button{ width: 100%; height: 100%; border-radius: 3rem;
+background-color: rgb(64, 53, 49); color: rgb(191, 180, 40);
+font-family: "Caveat", cursive; font-size: larger; font-weight: bold;}
+.map{width: 40%; height: 50%; 
+align-items: center;  }
+iframe{width: 100%; height: 70%; border-radius: 5%;margin-top: 20%;}
+label{font-size: 180%;width: 100%;}
+.drink{width: 80%; height: 20%;}
+footer{width: 100%; text-align: center; height: 20%; color: white;
+background-color: rgb(64, 53, 49); align-items: center;
+padding-top: 5%; font-size: 180%;}
+i{ font-size: 6rem; color: rgb(64, 53, 49); margin-left: 5%;
+margin-top: 5%; }
+@media screen  and (max-width:1024px){ 
+  nav{height: 50%; flex-wrap: wrap; justify-content: start; 
+  align-items: start; display:inline-block; flex-direction: column;} 
+  .img{ margin-left: 0; margin-top: 0; }
+  ul{ flex-wrap: wrap; gap: 0; width: 20px;}
+  a{font-size: medium;}
+  .section1{height: 70%;}
+  #one{font-size: 1.5rem; } #two{font-size: 1rem;}
+  .s2{display: flex; flex-wrap: wrap;} .p1{font-size: xx-large;}
+  .p2{font-size: xx-large;}
+  .drinks{display: flex; flex-wrap: wrap; } 
+  .section2{height: 100%; } .im{border-radius: 2rem;}
+  .about{transform: scale(0.75,0.75);}
+  .aboutp{height: 5%; width: 60%; font-size: 1rem; margin-top: -20%;
+   padding: 0 5%; }
+   .section3{height: 420%;}
+   .section4{height: 100%; margin-top: -300px; } 
+   .contacts{display: flex; flex-wrap: wrap; gap: 0;} 
+   .form{width: 90%; height: 30%; font-size: xx-small;} 
+   .map{width: 95%; margin-top: -35%;} .foot{font-size: x-small;}
+   .se4{width:40%; height: 40%; } .s4{gap:10px} i{font-size: 3rem;}
+   .bold{font-size: 60%;} .baby{font-size: 60%;} 
+   #ser3{margin-top: -12%;} #ser4{margin-top: -12%;}
+   .p3{font-size: xx-large;} .s{font-size: x-large;}
+   .p4{font-size: xx-large;} 
+}
